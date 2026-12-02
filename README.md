@@ -13,3 +13,7 @@ Do not treat this repo as an official source for GTA 6 facts. Official pages:
 - https://www.rockstargames.com/VI/media
 - https://www.playstation.com/en-us/games/grand-theft-auto-vi/
 - https://www.xbox.com/en-US/games/grand-theft-auto-vi
+
+## Support
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/anthonyleebuilds)
